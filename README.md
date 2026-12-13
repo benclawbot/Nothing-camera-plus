@@ -1,5 +1,8 @@
 # Camera+
 
+![Nothing Camera Plus · Project House](assets/project-house-hero.svg)
+
+
 An Android camera app, built from scratch as a clean-room project.
 
 **Clean-room statement.** Every file in this repository is original work written for this project, against public Android documentation and publicly posted user feedback. No code, resources, assets, fonts, icons, or other material from any shipped application — decompiled, extracted, or otherwise — is contained in or used by this repository. Third-party dependencies (AndroidX, CameraX, Jetpack Compose, Material Components, ZXing) are used under their own open-source licenses.
