@@ -1,6 +1,6 @@
 # Camera+
 
-![Nothing Camera Plus · Project House](assets/project-house-hero.svg)
+![Nothing Camera Plus · Project House](assets/project-house-creative-hero.webp)
 
 
 An Android camera app, built from scratch as a clean-room project.
